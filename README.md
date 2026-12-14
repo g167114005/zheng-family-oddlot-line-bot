@@ -21,3 +21,6 @@
 3. 執行 `start_line_bot.bat`。
 
 `data/`、`logs/`、`knowledge/`（含家庭資料與書籍摘要）不在此 repo 中。
+
+## 相關專案
+第 9 週作業 [AI 零股實驗日誌（odd-lot-ai-journal）](https://github.com/g167114005/odd-lot-ai-journal)（網站 https://g167114005.github.io/odd-lot-ai-journal/ ）是同一套零股模型 v6.8 的每日輸出日誌與觀念庫；本專案把同一個模型接上 LINE，讓家人用截圖互動。零股模型本身（notebook、交易紀錄）不公開，本 repo 只含 LINE 機器人與呼叫模型的介面。
